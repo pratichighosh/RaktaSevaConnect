@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.raktaseva.connect.app-mergeDebugResources-66:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\satwi\\.gradle\\caches\\8.10.2\\transforms\\97a358db6b7287bdd927d431a4090f15\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

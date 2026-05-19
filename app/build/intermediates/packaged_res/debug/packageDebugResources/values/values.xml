@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="red_dark">#FF991B1B</color>
+    <color name="red_primary">#FFDC2626</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Rakta-Seva Connect</string>
+    <string name="app_tagline">A Life-Saving Bridge</string>
+    <string name="gcm_defaultSenderId" translatable="false">852836377693</string>
+    <string name="google_api_key" translatable="false">AIzaSyBz0yz3YnxQstHKtBpWPaEiyBrEuaLiDEw</string>
+    <string name="google_app_id" translatable="false">1:852836377693:android:6e2a2c308f536dd5c899b4</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBz0yz3YnxQstHKtBpWPaEiyBrEuaLiDEw</string>
+    <string name="google_storage_bucket" translatable="false">raktaseva94.firebasestorage.app</string>
+    <string name="project_id" translatable="false">raktaseva94</string>
+    <style name="Theme.RaktaSevaConnect" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/red_primary</item>
+        <item name="android:navigationBarColor">@color/white</item>
+    </style>
+</resources>

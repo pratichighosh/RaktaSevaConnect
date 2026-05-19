@@ -1,0 +1,5 @@
+-keep,allowobfuscation,allowshrinking class com.raktaseva.connect.ui.viewmodel.AuthViewModel
+-keep,allowobfuscation,allowshrinking class com.raktaseva.connect.ui.viewmodel.AuthViewModel
+-keep,allowobfuscation,allowshrinking class com.raktaseva.connect.ui.viewmodel.DonorListViewModel
+-keep,allowobfuscation,allowshrinking class com.raktaseva.connect.ui.viewmodel.DonorListViewModel
+-keep,allowobfuscation,allowshrinking class com.raktaseva.connect.ui.viewmodel.HomeViewModel

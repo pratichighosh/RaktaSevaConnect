@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Blood drop / heart shape centered in the adaptive icon safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,78.5l-2.18,-1.98C39.6,65.52 32,58.42 32,49.75 32,42.63 37.63,37 44.75,37c4.01,0 7.86,1.87 9.25,4.82C55.39,38.87 59.24,37 63.25,37 70.37,37 76,42.63 76,49.75c0,8.67 -7.6,15.77 -19.82,26.78L54,78.5z"/>
+</vector>
